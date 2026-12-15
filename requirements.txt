@@ -1,0 +1,2 @@
+numpy>=1.24
+# Optional: scikit-learn, used by one test to cross-check nDCG and average precision.

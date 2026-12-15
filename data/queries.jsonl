@@ -1,0 +1,118 @@
+{"text": "how does lidar measure distance with laser pulses", "relevant": ["sens-lidar"], "kind": "keyword"}
+{"text": "stereo camera disparity and depth by triangulation", "relevant": ["sens-stereo"], "kind": "keyword"}
+{"text": "why does an IMU drift", "relevant": ["sens-imu"], "kind": "keyword"}
+{"text": "wheel encoder counts to distance travelled", "relevant": ["sens-encoder"], "kind": "keyword"}
+{"text": "RTK base station centimetre positioning", "relevant": ["sens-gps"], "kind": "keyword"}
+{"text": "wrist force-torque sensor for peg in hole insertion", "relevant": ["sens-ft"], "kind": "keyword"}
+{"text": "structured light versus time-of-flight depth camera", "relevant": ["sens-depthcam"], "kind": "keyword"}
+{"text": "radar Doppler shift in fog and rain", "relevant": ["sens-radar"], "kind": "keyword"}
+{"text": "Kalman filter predict and correct steps", "relevant": ["est-kalman"], "kind": "keyword"}
+{"text": "extended Kalman filter linearisation with Jacobians", "relevant": ["est-ekf"], "kind": "keyword"}
+{"text": "particle filter weighted samples and resampling", "relevant": ["est-particle"], "kind": "keyword"}
+{"text": "simultaneous localisation and mapping graph optimisation", "relevant": ["est-slam"], "kind": "keyword"}
+{"text": "loop closure removes accumulated drift", "relevant": ["est-loop"], "kind": "keyword"}
+{"text": "visual odometry scale unknown with one camera", "relevant": ["est-vo"], "kind": "keyword"}
+{"text": "Monte Carlo localisation on a known map with laser scans", "relevant": ["est-amcl"], "kind": "keyword"}
+{"text": "hand-eye calibration camera to gripper transform", "relevant": ["est-calib"], "kind": "keyword"}
+{"text": "A* heuristic that never overestimates", "relevant": ["plan-astar"], "kind": "keyword"}
+{"text": "Dijkstra shortest paths non-negative edge costs", "relevant": ["plan-dijkstra"], "kind": "keyword"}
+{"text": "RRT* rewiring neighbours", "relevant": ["plan-rrtstar"], "kind": "keyword"}
+{"text": "probabilistic roadmap for many queries", "relevant": ["plan-prm"], "kind": "keyword"}
+{"text": "potential field local minimum", "relevant": ["plan-potential"], "kind": "keyword"}
+{"text": "behaviour tree sequence and fallback nodes", "relevant": ["plan-bt"], "kind": "keyword"}
+{"text": "costmap inflation layer around obstacles", "relevant": ["plan-costmap"], "kind": "keyword"}
+{"text": "conflict-based search multi-agent path finding", "relevant": ["plan-mapf"], "kind": "keyword"}
+{"text": "PID proportional integral derivative terms", "relevant": ["ctrl-pid"], "kind": "keyword"}
+{"text": "integral windup when the actuator saturates", "relevant": ["ctrl-windup"], "kind": "keyword"}
+{"text": "linear-quadratic regulator Riccati equation", "relevant": ["ctrl-lqr"], "kind": "keyword"}
+{"text": "model predictive control horizon and limits", "relevant": ["ctrl-mpc"], "kind": "keyword"}
+{"text": "pure pursuit lookahead distance", "relevant": ["ctrl-purepursuit"], "kind": "keyword"}
+{"text": "impedance control stiffness and damping", "relevant": ["ctrl-impedance"], "kind": "keyword"}
+{"text": "inverse kinematics several solutions numerical methods", "relevant": ["kin-ik"], "kind": "keyword"}
+{"text": "manipulator Jacobian joint velocities to end effector velocity", "relevant": ["kin-jacobian"], "kind": "keyword"}
+{"text": "Denavit-Hartenberg four parameters per link", "relevant": ["kin-dh"], "kind": "keyword"}
+{"text": "arm singularity Jacobian drops rank", "relevant": ["kin-singularity"], "kind": "keyword"}
+{"text": "mecanum wheels rollers at 45 degrees", "relevant": ["mob-mecanum"], "kind": "keyword"}
+{"text": "Ackermann steering minimum turning radius", "relevant": ["mob-ackermann"], "kind": "keyword"}
+{"text": "ROS actions feedback and cancel for long-running goals", "relevant": ["sw-ros-actions"], "kind": "keyword"}
+{"text": "URDF links and joints XML", "relevant": ["sw-urdf"], "kind": "keyword"}
+{"text": "emergency stop must latch and override", "relevant": ["safe-estop"], "kind": "keyword"}
+{"text": "domain randomisation for policies trained in simulation", "relevant": ["ai-sim2real"], "kind": "keyword"}
+{"text": "behaviour cloning compounding error", "relevant": ["ai-imitation"], "kind": "keyword"}
+{"text": "harmonic drive backlash", "relevant": ["hw-harmonic"], "kind": "keyword"}
+{"text": "stepper motor skips steps when overloaded", "relevant": ["hw-stepper"], "kind": "keyword"}
+{"text": "speed and separation monitoring minimum distance to a person", "relevant": ["safe-ssm"], "kind": "keyword"}
+{"text": "laser scanner that is fooled by windows but fine at night", "relevant": ["sens-lidar"], "kind": "paraphrase"}
+{"text": "getting range from a pair of side-by-side cameras", "relevant": ["sens-stereo"], "kind": "paraphrase"}
+{"text": "chip that reports rotation rate and g-forces", "relevant": ["sens-imu"], "kind": "paraphrase"}
+{"text": "robot believes it drove further than it did on gravel", "relevant": ["sens-encoder", "mob-slip"], "kind": "paraphrase"}
+{"text": "satellite navigation stops working inside a warehouse", "relevant": ["sens-gps"], "kind": "paraphrase"}
+{"text": "cheap rangefinder that can see clear plastic", "relevant": ["sens-ultrasonic"], "kind": "paraphrase"}
+{"text": "letting the arm notice when it bumps into something", "relevant": ["sens-ft"], "kind": "paraphrase"}
+{"text": "fingertip sensing to catch an item sliding out of the hand", "relevant": ["sens-tactile"], "kind": "paraphrase"}
+{"text": "perception that keeps working in a sandstorm", "relevant": ["sens-radar"], "kind": "paraphrase"}
+{"text": "best estimator when everything is linear and the noise is bell-shaped", "relevant": ["est-kalman"], "kind": "paraphrase"}
+{"text": "keeping several possible locations alive at the same time", "relevant": ["est-particle"], "kind": "paraphrase"}
+{"text": "drawing a floor plan while working out where you are in it", "relevant": ["est-slam"], "kind": "paraphrase"}
+{"text": "robot realises it has been here before and straightens its map", "relevant": ["est-loop"], "kind": "paraphrase"}
+{"text": "working out how far you moved from video alone", "relevant": ["est-vo"], "kind": "paraphrase"}
+{"text": "merging several imperfect instruments into one better answer", "relevant": ["est-fusion"], "kind": "paraphrase"}
+{"text": "navigating from a known start with no outside reference", "relevant": ["est-deadreck"], "kind": "paraphrase"}
+{"text": "lost robot working out where it is on an existing map", "relevant": ["est-amcl"], "kind": "paraphrase"}
+{"text": "aligning the laser scanner with the camera so their data agree", "relevant": ["est-calib"], "kind": "paraphrase"}
+{"text": "search that guesses the remaining cost to finish sooner", "relevant": ["plan-astar"], "kind": "paraphrase"}
+{"text": "sampling planner for an arm with many joints that gives jagged routes", "relevant": ["plan-rrt"], "kind": "paraphrase"}
+{"text": "planner whose route keeps getting shorter the longer it runs", "relevant": ["plan-rrtstar"], "kind": "paraphrase"}
+{"text": "build a network of safe poses once and reuse it for every request", "relevant": ["plan-prm"], "kind": "paraphrase"}
+{"text": "robot trapped in a dead end because pull and push balance out", "relevant": ["plan-potential"], "kind": "paraphrase"}
+{"text": "making a motion smoother by minimising jerk", "relevant": ["plan-trajopt"], "kind": "paraphrase"}
+{"text": "alternative to state machines that stays manageable as it grows", "relevant": ["plan-bt", "plan-fsm"], "kind": "paraphrase"}
+{"text": "keeping planned routes a safe margin away from walls", "relevant": ["plan-costmap"], "kind": "paraphrase"}
+{"text": "fleet of warehouse robots that must not block each other in aisles", "relevant": ["plan-mapf"], "kind": "paraphrase"}
+{"text": "controller overshoots badly after the motor was maxed out for a while", "relevant": ["ctrl-windup"], "kind": "paraphrase"}
+{"text": "acting on a known demand before any error shows up", "relevant": ["ctrl-ff"], "kind": "paraphrase"}
+{"text": "picking weights on error and effort and getting the best gain", "relevant": ["ctrl-lqr"], "kind": "paraphrase"}
+{"text": "controller that re-optimises every cycle and respects limits", "relevant": ["ctrl-mpc"], "kind": "paraphrase"}
+{"text": "chasing a point further along the route makes the car cut corners", "relevant": ["ctrl-purepursuit"], "kind": "paraphrase"}
+{"text": "making the arm act like a spring so it gives way when touched", "relevant": ["ctrl-impedance"], "kind": "paraphrase"}
+{"text": "using the dynamics model to cancel gravity so simple gains work", "relevant": ["ctrl-computedtorque"], "kind": "paraphrase"}
+{"text": "different controller settings for fast and slow driving", "relevant": ["ctrl-gainsched"], "kind": "paraphrase"}
+{"text": "where is the tool given the joint angles", "relevant": ["kin-fk"], "kind": "paraphrase"}
+{"text": "which joint angles put the tool at this pose", "relevant": ["kin-ik"], "kind": "paraphrase"}
+{"text": "turning a push at the tool into motor torques", "relevant": ["kin-jacobian"], "kind": "paraphrase"}
+{"text": "arm needs huge joint speeds for a tiny tool movement", "relevant": ["kin-singularity"], "kind": "paraphrase"}
+{"text": "seven-joint arm swinging its elbow while the hand stays still", "relevant": ["kin-redundancy"], "kind": "paraphrase"}
+{"text": "deciding where the fingers should hold a part", "relevant": ["man-grasp"], "kind": "paraphrase"}
+{"text": "which kind of gripper for picking fruit", "relevant": ["man-gripper"], "kind": "paraphrase"}
+{"text": "how far can the arm reach", "relevant": ["man-workspace"], "kind": "paraphrase"}
+{"text": "two-wheeled robot that spins on the spot", "relevant": ["mob-diff"], "kind": "paraphrase"}
+{"text": "car-like robot that cannot rotate in place", "relevant": ["mob-ackermann"], "kind": "paraphrase"}
+{"text": "platform that can slide sideways", "relevant": ["mob-mecanum"], "kind": "paraphrase"}
+{"text": "a tiny angle mistake becomes a big position mistake", "relevant": ["mob-slip"], "kind": "paraphrase"}
+{"text": "decoupled programs passing sensor streams by name", "relevant": ["sw-ros-topics"], "kind": "paraphrase"}
+{"text": "asking where the camera is relative to the map", "relevant": ["sw-tf"], "kind": "paraphrase"}
+{"text": "one robot description shared by the simulator and the planner", "relevant": ["sw-urdf"], "kind": "paraphrase"}
+{"text": "trying code out without risking the real machine", "relevant": ["sw-sim"], "kind": "paraphrase"}
+{"text": "why motor control code must never be late", "relevant": ["sw-realtime"], "kind": "paraphrase"}
+{"text": "replaying recorded sensor data to reproduce a bug", "relevant": ["sw-bag"], "kind": "paraphrase"}
+{"text": "big red button that cuts motor power", "relevant": ["safe-estop"], "kind": "paraphrase"}
+{"text": "robot arm that is safe to stand next to without a cage", "relevant": ["safe-cobot"], "kind": "paraphrase"}
+{"text": "robot slows down as somebody walks toward it", "relevant": ["safe-ssm"], "kind": "paraphrase"}
+{"text": "invisible beams that halt the machine when someone walks through", "relevant": ["safe-lightcurtain"], "kind": "paraphrase"}
+{"text": "listing what could go wrong and how likely before building a cell", "relevant": ["safe-risk"], "kind": "paraphrase"}
+{"text": "area the robot is not allowed to go into", "relevant": ["safe-geofence"], "kind": "paraphrase"}
+{"text": "learning from trial and error instead of being programmed", "relevant": ["ai-rl"], "kind": "paraphrase"}
+{"text": "teaching a robot by showing it examples", "relevant": ["ai-imitation"], "kind": "paraphrase"}
+{"text": "works in the simulator but fails on the real robot", "relevant": ["ai-sim2real", "sw-sim"], "kind": "paraphrase"}
+{"text": "drawing rectangles around things in a picture and naming them", "relevant": ["ai-detect"], "kind": "paraphrase"}
+{"text": "a category for every pixel", "relevant": ["ai-segment"], "kind": "paraphrase"}
+{"text": "where a part is and which way it is turned, from a camera", "relevant": ["ai-pose"], "kind": "paraphrase"}
+{"text": "turning plain English instructions into robot steps", "relevant": ["ai-llmplan"], "kind": "paraphrase"}
+{"text": "one network that goes from pictures and words straight to motor commands", "relevant": ["ai-vla"], "kind": "paraphrase"}
+{"text": "agent games the bonus points instead of finishing the job", "relevant": ["ai-reward"], "kind": "paraphrase"}
+{"text": "motor that holds an angle against a load using feedback", "relevant": ["hw-servo"], "kind": "paraphrase"}
+{"text": "open-loop motor that silently loses its place when pushed too hard", "relevant": ["hw-stepper"], "kind": "paraphrase"}
+{"text": "compact gear with a flexing cup and no play", "relevant": ["hw-harmonic"], "kind": "paraphrase"}
+{"text": "why drones use motors without brushes", "relevant": ["hw-bldc"], "kind": "paraphrase"}
+{"text": "saving enough charge to get back to the dock", "relevant": ["hw-battery"], "kind": "paraphrase"}
+{"text": "air-powered gripper that is only open or shut", "relevant": ["hw-pneumatic"], "kind": "paraphrase"}
